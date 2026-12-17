@@ -143,15 +143,29 @@ Bachelor of Science with Honours — Information Systems
 ## Projects
   Access bank Database Management System (BDBMS)
   ### Customer Account Inquiry System
-  #### 1. SQL JOIN operations.
-1. Relational database management.
-2. Data retrieval across multiple tables.
-3. Customer account information management.
-4. SQL sorting and data presentation.
+  
+1.SQL JOIN operations.
+2. Relational database management.
+3. Data retrieval across multiple tables.
+4. Customer account information management.
+5. SQL sorting and data presentation.
   #### Bank Transaction Management System
  1. Deposits – Adding money to customer accounts.
-2. Withdrawals – Removing money from customer accounts.
-3. Transfers – Moving money between two customer accounts.
+Step 1: Create the Deposit Stored Procedure
+First stored procedure will allow a customer to deposit money into an existing bank account.
+
+It will:
+1. Verify that the account exists.
+2. Confirm that the account is active.
+3. Ensure the deposit amount is greater than zero.
+4. Update the account balance.
+5. Record the transaction in the transactions table.
+6. Commit the operation if successful.
+7. Roll back if an error occurs.
+  ## https://github.com/rahmek/banking-database-management-system/commit/78ce33c7b31946822d81c2151a88e39cc9b07365
+
+3. Withdrawals – Removing money from customer accounts.
+4. Transfers – Moving money between two customer accounts.
 
 ## GitHub
 
