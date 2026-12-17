@@ -151,7 +151,8 @@ Bachelor of Science with Honours — Information Systems
 5. SQL sorting and data presentation.
   #### Bank Transaction Management System
  1. Deposits – Adding money to customer accounts.
-Step 1: Create the Deposit Stored Procedure
+ 
+  Create the Deposit Stored Procedure
 First stored procedure will allow a customer to deposit money into an existing bank account.
 
 It will:
@@ -166,6 +167,16 @@ It will:
  https://github.com/rahmek/banking-database-management-system/commit/78ce33c7b31946822d81c2151a88e39cc9b07365
 
 3. Withdrawals – Removing money from customer accounts.
+A withdrawal occurs when a customer takes money out of their bank account.
+
+The stored procedure will ensure that:
+1. The account exists.
+2. The account is active.
+3. The withdrawal amount is greater than zero.
+4. The customer has sufficient funds.
+5. The account balance is updated.
+6. The withdrawal is recorded in the transactions table.
+7. The operation is committed only when everything succeeds.
 4. Transfers – Moving money between two customer accounts.
 
 ## GitHub
