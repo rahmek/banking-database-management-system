@@ -139,7 +139,9 @@ Bachelor of Science with Honours — Information Systems
 - Data Analytics Projects	Python, Excel, Power BI	Data Analysis
 - Database Security Labs	Oracle, SQL	Security & Access Control
 - Contact & Portfolio
-  
+
+## Projects
+  Access bank Database Management System (BDBMS)
 ## GitHub
 
 🔗 github.com/rahmek
