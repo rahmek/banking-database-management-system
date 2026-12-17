@@ -162,7 +162,8 @@ It will:
 5. Record the transaction in the transactions table.
 6. Commit the operation if successful.
 7. Roll back if an error occurs.
-   https://github.com/rahmek/banking-database-management-system/commit/78ce33c7b31946822d81c2151a88e39cc9b07365
+
+ https://github.com/rahmek/banking-database-management-system/commit/78ce33c7b31946822d81c2151a88e39cc9b07365
 
 3. Withdrawals – Removing money from customer accounts.
 4. Transfers – Moving money between two customer accounts.
