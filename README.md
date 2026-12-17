@@ -142,6 +142,17 @@ Bachelor of Science with Honours — Information Systems
 
 ## Projects
   Access bank Database Management System (BDBMS)
+  ### Customer Account Inquiry System
+  #### 1. SQL JOIN operations.
+1. Relational database management.
+2. Data retrieval across multiple tables.
+3. Customer account information management.
+4. SQL sorting and data presentation.
+  #### Bank Transaction Management System
+ 1. Deposits – Adding money to customer accounts.
+2. Withdrawals – Removing money from customer accounts.
+3. Transfers – Moving money between two customer accounts.
+
 ## GitHub
 
 🔗 github.com/rahmek
