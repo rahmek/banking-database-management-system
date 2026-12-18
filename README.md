@@ -6,7 +6,7 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 
 ##  PORTFOLIO NAVIGATION
 
-### 1. Database Design
+### 1. DATABASE DESIGN
 
 | TABLE NAME | VIEW SQL SCRIPT |
 |---|---|
@@ -19,7 +19,7 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 | TRANSACTIONS | [View Transactions Script](scripts%20for%20branch_data.sql) |
 | LOANS | [View Loans Script](loans_scripts%20code.sql) |
 
-## ADVANCED SQL QUERIES
+### 2. ADVANCED SQL QUERIES
 
 | CATEGORY | VIEW SCRIPT |
 |---|---|
