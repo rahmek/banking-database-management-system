@@ -179,6 +179,7 @@ The stored procedure will ensure that:
 7. The operation is committed only when everything succeeds.
 4. Transfers – Moving money between two customer accounts.
 
+https://github.com/rahmek/banking-database-management-system/commit/ec52b5c0a975973d028dac842897b1ae1828f034
 ## GitHub
 
 🔗 github.com/rahmek
