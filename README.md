@@ -129,7 +129,7 @@ Bachelor of Science with Honours — Information Systems
 - Data Visualization
 - Virtualization
  
- #### Project	Technologies	Focus
+ ## Project	Technologies	Focus
  
 - Bank Database Management System	MySQL, SQL	Banking Database
 - Oracle DBA Portfolio	Oracle, SQL, PL/SQL	Database Administration
