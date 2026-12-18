@@ -179,6 +179,7 @@ The stored procedure will ensure that:
 5. The account balance is updated.
 6. The withdrawal is recorded in the transactions table.
 7. The operation is committed only when everything succeeds.
+
 https://github.com/rahmek/banking-database-management-system/commit/ec52b5c0a975973d028dac842897b1ae1828f034
 
 ### c. Fund Transfer Management System
