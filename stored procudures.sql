@@ -515,3 +515,172 @@ SELECT
 FROM transactions
 WHERE reference_number IS NOT NULL
 ORDER BY transaction_id DESC;
+
+DELIMITER //
+CREATE PROCEDURE GETCUSTOMER_IDs(
+in p_cus_id int,
+in p_cus_number varchar(20),
+in p_L_name varchar(10),
+in p_gender varchar(1),
+in p_date_of_birth date,
+in P_registration_date date
+)
+begin
+insert into customer(cus_id,cus_number,L_name,gender,date_of_birth,registration_date)
+values(1,CUS000021,Johnson,m,1989-04-12,2026-08-27)
+from customers;
+end delimiter //
+
+call GETCUSTOMER_IDs(1,CUS000021);
+
+call GetAllCustomers
+
+select * from accounts;
+
+ALTER TABLE ACCOUNT
+rename TO ACCOUNTS;
+
+select * from Accounts;
+
+drop table accounts;
+
+/* this querie closes a bank account.
+it chnages the status to close 
+and record the closing date.
+*/
+use bank_db;
+
+update accounts
+set account_status = 'close',
+Closing_Date = current_date
+where account_number = '1000000002';
+
+update accounts
+set account_status = 'close',
+Closing_Date = current_date
+where account_number = '10000000018';
+/* to join two relations */
+SELECT
+    (Accounts.Account_id, customers.cus_id, Balance,Account_Status,Opening_Date,Closing_Date)
+FROM Accounts
+join customers on Accounts.cus_id = Accounts.Account_id;
+/* update table */
+update accounts 
+set currency = USD
+where acoount_id = 18;
+
+select * from accounts;
+
+alter table accounts
+add column Account_Type varchar(10);
+
+ /* another way of inserting multiple but its not seems to be working  */ 
+ 
+ update accounts
+ set account_id = case account_type
+ when 2 then 'saving'
+ when 3 then 'current'
+ when 4 then 'savings'
+ when 5 then 'savings'
+ when 6 then 'savings'
+ end
+ where account_id(2,3,4,5,6);
+ 
+ /* update table */
+ update accounts 
+ set account_type = 'savings'
+ where account_id = 5;
+ 
+select customers.cus_id,F_name,M_name,L_name,accounts.account_number,accounts.balance
+from customers 
+join accounts on customers.account_id = account_id;
+
+use bank_db;
+
+select customers.cus_id,F_name,M_name,L_name,account_number,balance
+from customers 
+inner join accounts on customers.account_id = accounts.account_id
+;
+
+select * from customers;
+
+drop table customers;
+alter table customers drop column Doct_Type;
+select * from customers;
+alter table customers 
+modify UpdatedAt timestamp DEFAULT current_timestamp on update current_timestamp;
+/* outout of two or relations */ 
+SELECT
+    employees.employee_id,
+    employees.f_name,
+    employees.m_name,
+    employees.l_name,
+    employees.position,
+    employees.salary,
+    departments.department_name,
+    branch.branch_name
+FROM employees
+INNER JOIN departments
+    ON employees.department_id = departments.department_id
+INNER JOIN branch
+    ON employees.branch_id = branch.branch_id
+    ;
+
+/* output of three table with a branch_code */
+
+SELECT
+    employees.employee_id,
+    employees.f_name,
+    employees.m_name,
+    employees.l_name,
+    employees.position,
+    employees.salary,
+    departments.department_name,
+    branch.branch_name
+FROM employees
+INNER JOIN departments
+    ON employees.department_id = departments.department_id
+INNER JOIN branch
+    ON employees.branch_id = branch.branch_id
+    WHERE branch.branch_code = 'BR001';
+    
+    /* join two table */
+SELECT
+    customers.Cus_ID,
+    F_Name,
+    L_Name,
+    Account_Number,
+    Account_Type
+FROM customers
+INNER JOIN accounts
+    ON customers.account_id = accounts.account_id;
+    
+    select * from departments 
+    
+    update departments 
+    set employee_id = 3
+    where department_id = 18;
+    
+    /* CREATE PROCEDURE WITH A PARAMETER */
+DELIMITER //
+   CREATE PROCEDURE GET_EMPLOYEES_BY_BRANCH_ID (IN P_BRANCH_ID VARCHAR(20)
+   )
+BEGIN 
+
+SELECT
+    employees.employee_id,
+    employees.f_name,
+    employees.m_name,
+    employees.l_name,
+    employees.position,
+    employees.salary,
+    departments.department_name,
+    branch.branch_name
+FROM employees
+INNER JOIN departments
+    ON employees.department_id = departments.department_id
+INNER JOIN branch
+    ON employees.branch_id = branch.branch_id
+    WHERE branch.branch_code = P_BRANCH_ID;
+END //
+DELIMITER ;
