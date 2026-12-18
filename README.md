@@ -35,6 +35,7 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 | STORED PROCEDURES | [View Stored Procedures](stored%20procudures.sql) |
 | FUNCTIONS | [View Functions](functions.sql) |
 | VIEWS | [View Views Script](views%20script.sql) |
+| TRIGGERS | [View Triggers Script](trigger%20scripts.sql) |
 
 ### 4. Database Security
 - [User Management](Database-Security/users.sql)
