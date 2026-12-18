@@ -28,11 +28,13 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 | SUBQUERIES | [View Subqueries](SubQueries.sql) |
 | DATA MANIPULATION (DML) | [View Data Manipulation](DATA%20MANIPULATION.sql) |
 
-### 3. PL/SQL Development
-- [Stored Procedures](Stored-Procedures/procedures.sql)
-- [Functions](Stored-Procedures/functions.sql)
-- [Triggers](Stored-Procedures/triggers.sql)
-- [Views](Stored-Procedures/views.sql)
+### 3.  PL/SQL DEVELOPMENT
+
+| CATEGORY | VIEW SQL SCRIPT |
+|---|---|
+| STORED PROCEDURES | [View Stored Procedures](stored%20procudures.sql) |
+| FUNCTIONS | [View Functions](functions.sql) |
+| VIEWS | [View Views Script](views%20script.sql) |
 
 ### 4. Database Security
 - [User Management](Database-Security/users.sql)
