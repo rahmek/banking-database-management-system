@@ -21,21 +21,28 @@ A practical relational database project designed around a banking environment.
 
 The project demonstrates the design and management of interconnected banking data, including:
 
-##- Customers
+## Customers
 https://github.com/rahmek/banking-database-management-system/blob/main/customers%20scripts%20code.sql
-##- Accounts
+
+## Accounts
 https://github.com/rahmek/banking-database-management-system/blob/main/scripts%20for%20accounts.sql
-##- Branches
+
+## Branches
 https://github.com/rahmek/banking-database-management-system/blob/main/scripts%20for%20branch_data.sql
-##- Employees
+
+## Employees
  https://github.com/rahmek/banking-database-management-system/blob/main/scripts%20for%20employyes%20data.sql
-##- Departments
+
+## Departments
 https://github.com/rahmek/banking-database-management-system/blob/main/script%20department%20data.sql
-##- Transactions
+
+## Transactions
  https://github.com/rahmek/banking-database-management-system/blob/main/transactions.sql
-##- Payments
+
+## Payments
  https://github.com/rahmek/banking-database-management-system/blob/main/payments_scripts.sql
-##- Loans
+
+## Loans
 https://github.com/rahmek/banking-database-management-system/blob/main/loans_scripts%20code.sql
 
 ## Technical concepts demonstrated
