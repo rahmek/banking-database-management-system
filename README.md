@@ -19,12 +19,14 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 | TRANSACTIONS | [View Transactions Script](scripts%20for%20branch_data.sql) |
 | LOANS | [View Loans Script](loans_scripts%20code.sql) |
 
-### 3. SQL QUERIES
+## ADVANCED SQL QUERIES
 
-- [BASIC SQL QUERIES](Basic%20Sql%20queries.%20sql.sql)
-- [Joins and Relationships](SQL-Queries/joins.sql)
-- [Subqueries](SQL-Queries/subqueries.sql)
-- [Data Manipulation](SQL-Queries/dml-queries.sql)
+| CATEGORY | VIEW SCRIPT |
+|---|---|
+| BASIC SQL QUERIES[View Basic Queries](Basic%20Sql%20queries.%20sql.sql)
+| JOINs AND RELATIONSHIPS | [View JOINs and Relationships](Join%20and%20ralationship.sql) |
+| SUBQUERIES | [View Subqueries](SubQueries.sql) |
+| DATA MANIPULATION (DML) | [View Data Manipulation](DATA%20MANIPULATION.sql) |
 
 ### 3. PL/SQL Development
 - [Stored Procedures](Stored-Procedures/procedures.sql)
