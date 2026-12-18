@@ -9,7 +9,6 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 ### 1. Database Design
 - [CUSTOMERS ](customers%20scripts%20code.sql)
 - [Accounts Table](scripts/accounts.sql)
-- [Account Type Table](scripts/account_type.sql)
 - [Employees Table](scripts/employees.sql)
 - [Branches Table](scripts/branches.sql)
 - [Departments Table](scripts/departments.sql)
