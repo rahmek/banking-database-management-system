@@ -281,15 +281,7 @@ VALUES
 ('CUS000120','Rebecca','Sarah','Thomas','1998-12-07','F','Sierra Leonean','SLID100120','rebecca.thomas120@gmail.com','+23276100120','Nurse','Single','Individual');
 
 
-select * from customers;
-alter table customers 
-add column Branch_ID int;
 
-alter table customers
-add constraint fk_branch_id
-foreign key (Branch_ID)
-references branch(Branch_ID);
 
-update customers
-set branch_id = 28
-where cus_id = 16;
+
+
