@@ -196,16 +196,8 @@ Our transfer procedure must:
 9. Record both sides of the transfer.
 10. Roll back everything if any operation fails.
 
-4. Transfers – Moving money between two customer accounts.
+https://github.com/rahmek/banking-database-management-system/commit/526c1708c356479b434d8e38b284df32a1f4084d
 
-
-## GitHub
-
-🔗 github.com/rahmek
-
-## Oracle DBA Portfolio
-
-🔗 Oracle DBA Portfolio
 
 ## My Goal
 
