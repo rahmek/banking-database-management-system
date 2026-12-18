@@ -15,7 +15,7 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 | EMPLOYEES | [View Employees Script](scripts%20for%20employyes%20data.sql) |
 | PAYMENTS | [View Payments Script](payments_scripts.sql) |
 | DEPARTMENTS | [View Departments Script](script%20department%20data.sql) |
-| BRANCHES | [View Branch Script](scripts%20for%20branch_data.sql) |
+| BRANCHES | [View Branches Script](scripts%20for%20branch_data.sql) |
 | TRANSACTIONS | [View Transactions Script](scripts%20for%20branch_data.sql) |
 | LOANS | [View Loans Script](loans_scripts%20code.sql) |
 
