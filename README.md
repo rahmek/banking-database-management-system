@@ -113,7 +113,6 @@ In addition to database administration, I have experience and interest in:
 
 This allows me to work with data from both the database administration and analytics perspectives.
 
-
 ## Professional Development
 
 I continuously build my technical knowledge through practical projects, database labs, documentation, and hands-on SQL/Oracle exercises.
@@ -129,8 +128,6 @@ Bachelor of Science with Honours — Information Systems
 - Data Analytics
 - Data Visualization
 - Virtualization
-
- ## Featured Projects
  
  #### Project	Technologies	Focus
  
@@ -142,29 +139,29 @@ Bachelor of Science with Honours — Information Systems
 
 ## Projects
   Access bank Database Management System (BDBMS)
-  ### Customer Account Inquiry System
+  ## Customer Account Inquiry System
   
-1.SQL JOIN operations.
-2. Relational database management.
-3. Data retrieval across multiple tables.
-4. Customer account information management.
-5. SQL sorting and data presentation.
+-  SQL JOIN operations.
+-  Relational database management.
+-  Data retrieval across multiple tables.
+-  ustomer account information management.
+-  SQL sorting and data presentation.
   
 ## Bank Transaction Management System
- ### a. Deposits – Adding money to customer accounts.
+ ## a. Deposits – Adding money to customer accounts.
  
 Create the Deposit Stored Procedure
 
 First stored procedure will allow a customer to deposit money into an existing bank account.
 
 It will:
-1. Verify that the account exists.
-2. Confirm that the account is active.
-3. Ensure the deposit amount is greater than zero.
-4. Update the account balance.
-5. Record the transaction in the transactions table.
-6. Commit the operation if successful.
-7. Roll back if an error occurs.
+- Verify that the account exists
+- Confirm that the account is active.
+- Ensure the deposit amount is greater than zero.
+- Update the account balance.
+- Record the transaction in the transactions table.
+- Commit the operation if successful.
+- Roll back if an error occurs.
 
  https://github.com/rahmek/banking-database-management-system/commit/78ce33c7b31946822d81c2151a88e39cc9b07365
 
@@ -172,29 +169,29 @@ It will:
 A withdrawal occurs when a customer takes money out of their bank account.
 
 The stored procedure will ensure that:
-1. The account exists.
-2. The account is active.
-3. The withdrawal amount is greater than zero.
-4. The customer has sufficient funds.
-5. The account balance is updated.
-6. The withdrawal is recorded in the transactions table.
-7. The operation is committed only when everything succeeds.
+- The account exists.
+- The account is active.
+- The withdrawal amount is greater than zero.
+- The customer has sufficient funds.
+- The account balance is updated.
+- The withdrawal is recorded in the transactions table.
+- The operation is committed only when everything succeeds.
 
 https://github.com/rahmek/banking-database-management-system/commit/ec52b5c0a975973d028dac842897b1ae1828f034
 
 ### c. Fund Transfer Management System
 Develop a stored procedure that allows customers to transfer money from one bank account to another.
 Our transfer procedure must:
-1. Confirm that both accounts exist.
-2. Ensure both accounts are active.
-3. Prevent transfers to the same account.
-4. Ensure the transfer amount is greater than zero.
-5. Ensure the sender has sufficient funds.
-6. Ensure both accounts use the same currency.
-7. Deduct money from the sender.
-8. Credit money to the receiver.
-9. Record both sides of the transfer.
-10. Roll back everything if any operation fails.
+- Confirm that both accounts exist.
+- Ensure both accounts are active.
+- Prevent transfers to the same account.
+- Ensure the transfer amount is greater than zero.
+- Ensure the sender has sufficient funds.
+- Ensure both accounts use the same currency.
+- Deduct money from the sender.
+- Credit money to the receiver.
+- Record both sides of the transfer.
+- Roll back everything if any operation fails.
 
 https://github.com/rahmek/banking-database-management-system/commit/526c1708c356479b434d8e38b284df32a1f4084d
 
