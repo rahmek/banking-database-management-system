@@ -28,6 +28,30 @@ DROP COLUMN Account_ID;
 ALTER TABLE customers
 DROP COLUMN Branch_ID;
 
+delimiter //
+create  procedure GetAllCustomers()
+begin
+select Cus_ID ID, Cus_number Num, F_name F,M_name M, L_name L ,gender G, phone_number Num
+ from customers;
+end //
+
+DELIMITER //
+CREATE PROCEDURE GETCUSTOMER_IDs(
+in p_cus_id int,
+in p_cus_number varchar(20),
+in p_L_name varchar(10),
+in p_gender varchar(1),
+in p_date_of_birth date,
+in P_registration_date date
+)
+begin
+insert into customer(cus_id,cus_number,L_name,gender,date_of_birth,registration_date)
+values(1,CUS000021,Johnson,m,1989-04-12,2026-08-27)
+from customers;
+end delimiter //
+
+call GETCUSTOMER_IDs(1,CUS000021);
+
 SELECT
     c.Cus_ID,
     c.Cus_Number,
