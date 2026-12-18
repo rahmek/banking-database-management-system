@@ -179,6 +179,7 @@ The stored procedure will ensure that:
 5. The account balance is updated.
 6. The withdrawal is recorded in the transactions table.
 7. The operation is committed only when everything succeeds.
+https://github.com/rahmek/banking-database-management-system/commit/ec52b5c0a975973d028dac842897b1ae1828f034
 
 ### c. Fund Transfer Management System
 Develop a stored procedure that allows customers to transfer money from one bank account to another.
@@ -193,9 +194,10 @@ Our transfer procedure must:
 8. Credit money to the receiver.
 9. Record both sides of the transfer.
 10. Roll back everything if any operation fails.
+
 4. Transfers – Moving money between two customer accounts.
 
-https://github.com/rahmek/banking-database-management-system/commit/ec52b5c0a975973d028dac842897b1ae1828f034
+
 ## GitHub
 
 🔗 github.com/rahmek
