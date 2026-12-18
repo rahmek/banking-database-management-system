@@ -7,14 +7,17 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 ##  PORTFOLIO NAVIGATION
 
 ### 1. Database Design
-- [CUSTOMERS ](customers%20scripts%20code.sql)
-- [Accounts Table](scripts/accounts.sql)
-- [Employees Table](scripts/employees.sql)
-- [Branches Table](scripts/branches.sql)
-- [Departments Table](scripts/departments.sql)
-- [Transactions Table](scripts/transactions.sql)
-- [Payments Table](scripts/payments.sql)
-- [Loans Table](scripts/loans.sql)
+
+| TABLE NAME | VIEW SQL SCRIPT |
+|---|---|
+| CUSTOMERS | [View Customers Script](customers%20scripts%20code.sql) |
+| ACCOUNTS | [View Accounts Script](scripts%20for%20accounts.sql) |
+| EMPLOYEES | [View Employees Script](scripts%20for%20employyes%20data.sql) |
+| PAYMENTS | [View Payments Script](payments_scripts.sql) |
+| DEPARTMENTS | [View Departments Script](script%20department%20data.sql) |
+| BRANCHES | [View Branch Script](scripts%20for%20branch_data.sql) |
+| TRANSACTIONS | [View Transactions Script](scripts%20for%20branch_data.sql) |
+| LOANS | [View Loans Script](loans_scripts%20code.sql) |
 
 ### 2. SQL Queries
 - [Basic SQL Queries](SQL-Queries/basic-queries.sql)
