@@ -37,9 +37,14 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 | VIEWS | [View Views Script](views%20script.sql) |
 | TRIGGERS | [View Triggers Script](trigger%20scripts.sql) |
 
-### 4. Database Security
-- [User Management](Database-Security/users.sql)
-- [Roles and Privileges](Database-Security/roles-privileges.sql)
+### 4. DATABASE SECURITY
+
+| CATEGORY | SQL SCRIPT |
+|---|---|
+| USER MANAGEMENT | [View User Management](Database-Security/user_management.sql) |
+| GRANT AND REVOKE | [View Privileges](Database-Security/grant_revoke_privileges.sql) |
+| ROLES AND PRIVILEGES | [View Roles](Database-Security/roles_and_privileges.sql) |
+| ACCESS CONTROL | [View Access Control](Database-Security/access_control.sql) |
 
 ### 5. Performance Optimization
 - [Index Management](Performance-Optimization/indexes.sql)
