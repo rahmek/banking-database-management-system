@@ -19,7 +19,7 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 | TRANSACTIONS | [View Transactions Script](scripts%20for%20branch_data.sql) |
 | LOANS | [View Loans Script](loans_scripts%20code.sql) |
 
-### 2. ADVANCED SQL QUERIES
+### 2. 📚 SQL QUERIES
 
 | CATEGORY | VIEW SCRIPT |
 |---|---|
@@ -28,7 +28,7 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 | SUBQUERIES | [View Subqueries](SubQueries.sql) |
 | DATA MANIPULATION (DML) | [View Data Manipulation](DATA%20MANIPULATION.sql) |
 
-### 3.  PL/SQL DEVELOPMENT
+### 3. ⚙️ PL/SQL DEVELOPMENT
 
 | CATEGORY | VIEW SQL SCRIPT |
 |---|---|
@@ -37,14 +37,14 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 | VIEWS | [View Views Script](views%20script.sql) |
 | TRIGGERS | [View Triggers Script](trigger%20scripts.sql) |
 
-### 4. DATABASE SECURITY
+### 4. 🔐 DATABASE SECURITY AND ACCESS CONTROL
 
-| CATEGORY | SQL SCRIPT |
+| CATEGORY | VIEW SQL SCRIPT |
 |---|---|
-| USER MANAGEMENT | [View User Management](Database-Security/user_management.sql) |
-| GRANT AND REVOKE | [View Privileges](Database-Security/grant_revoke_privileges.sql) |
-| ROLES AND PRIVILEGES | [View Roles](Database-Security/roles_and_privileges.sql) |
-| ACCESS CONTROL | [View Access Control](Database-Security/access_control.sql) |
+| USER MANAGEMENT | [View User Management](USER%20MANAGEMENT.sql) |
+| GRANT AND REVOKE PRIVILEGES | [View Grant and Revoke](GRANT%20AND%20REVOKE%20PRIVILEGES.sql) |
+| ACCESS CONTROL | [View Access Control](https://github.com/rahmek/banking-database-management-system/commit/92be543db17921fa07ddebbc9a0c175829fc33fc) |
+| DATA MANIPULATION | [View Data Manipulation](DATA%20MANIPULATION.sql) |
 
 ### 5. Performance Optimization
 - [Index Management](Performance-Optimization/indexes.sql)
