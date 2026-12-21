@@ -12,7 +12,7 @@ The Banking Database Management System (bank_db) is designed using a relational 
 
 | TABLE NAME | VIEW |
 |----|----|
-| DATABASE DESIFN | [VIEW] (https://github.com/rahmek/banking-database-management-system/blob/main/Banking%20Database%20Architecture%20Infographic.png?utm_source=chatgpt.com) |
+| DATABASE DESIFN | [View Database Architecture Diagram] |
 
 | TABLE NAME | VIEW SQL SCRIPT |
 |---|---|
