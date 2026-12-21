@@ -10,6 +10,9 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 
 The Banking Database Management System (bank_db) is designed using a relational database model implemented in MySQL 8.0. The database organises and manages essential banking information, including customers, accounts,transactions, payments, loans, employees, branches, and departments. Its design establishes structured relationships between tables through primary keys and foreign keys to ensure data integrity, consistency, accuracy, and efficient data retrieval. The system also incorporates relational constraints and database security principles to support reliable data management, minimise data redundancy, and maintain referential integrity. Overall, the database architecture provides a structured and scalable foundation for banking operations, reporting, and administrative management.
 
+| TABLE NAME | VIEW |
+|----|----|
+| DATABASE DESIFN | [VIEW] (https://github.com/rahmek/banking-database-management-system/blob/main/Banking%20Database%20Architecture%20Infographic.png?utm_source=chatgpt.com) |
 
 | TABLE NAME | VIEW SQL SCRIPT |
 |---|---|
