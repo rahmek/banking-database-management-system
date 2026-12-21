@@ -4,9 +4,7 @@
 
 Welcome to my Oracle Database Administration (DBA) Portfolio. This repository showcases my practical knowledge and skills in SQL, PL/SQL, database design, administration, security, performance optimization, and database management.
 
-##  PORTFOLIO NAVIGATION
-
-### 1. 🏦 DATABASE DESIGN AND ARCHITECTURE
+### 1. DATABASE DESIGN AND ARCHITECTURE
 
 The Banking Database Management System (bank_db) is designed using a relational database model implemented in MySQL 8.0. The database organises and manages essential banking information, including customers, accounts,transactions, payments, loans, employees, branches, and departments. Its design establishes structured relationships between tables through primary keys and foreign keys to ensure data integrity, consistency, accuracy, and efficient data retrieval. The system also incorporates relational constraints and database security principles to support reliable data management, minimise data redundancy, and maintain referential integrity. Overall, the database architecture provides a structured and scalable foundation for banking operations, reporting, and administrative management.
 
