@@ -8,6 +8,9 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 
 ### 1. DATABASE DESIGN
 
+The Banking Database Management System (bank_db) is designed using a relational database model implemented in MySQL 8.0. The database organises and manages essential banking information, including customers, accounts,transactions, payments, loans, employees, branches, and departments. Its design establishes structured relationships between tables through primary keys and foreign keys to ensure data integrity, consistency, accuracy, and efficient data retrieval. The system also incorporates relational constraints and database security principles to support reliable data management, minimise data redundancy, and maintain referential integrity. Overall, the database architecture provides a structured and scalable foundation for banking operations, reporting, and administrative management.
+
+
 | TABLE NAME | VIEW SQL SCRIPT |
 |---|---|
 | CUSTOMERS | [View Customers Script](customers%20scripts%20code.sql) |
@@ -64,3 +67,95 @@ Welcome to my Oracle Database Administration (DBA) Portfolio. This repository sh
 **Technologies:** Oracle SQL | PL/SQL | MySQL | SQL Server | GitHub
 
 **Professional Focus:** Database Administration | Database Security | Data Management | Performance Optimization
+
+
+BANKING-DATABASE-MANAGEMENT-SYSTEM/
+│
+├── README.md
+│
+├── 01_DATABASE_DESIGN/
+│   ├── database_architecture.png
+│   ├── ERD_diagram.png
+│   ├── database_schema.sql
+│   └── data_dictionary.md
+│
+├── 02_DATABASE_CREATION/
+│   ├── create_database.sql
+│   ├── customers.sql
+│   ├── accounts.sql
+│   ├── employees.sql 
+│   ├── branches.sql
+│   ├── departments.sql
+│   ├── transactions.sql
+│   ├── payments.sql
+│   └── loans.sql
+│
+├── 03_BASIC_SQL/
+│   ├── SELECT.sql
+│   ├── WHERE.sql
+│   ├── ORDER_BY.sql
+│   └── aggregate_functions.sql
+│
+├── 04_ADVANCED_SQL/
+│   ├── joins.sql
+│   ├── subqueries.sql
+│   ├── data_manipulation.sql
+│   └── relationships.sql
+│
+├── 05_DATABASE_PROGRAMMING/
+│   ├── stored_procedures.sql
+│   ├── functions.sql
+│   ├── views.sql
+│   └── triggers.sql
+│
+├── 06_DATABASE_SECURITY/
+│   ├── user_management.sql
+│   ├── roles.sql
+│   ├── grant_privileges.sql
+│   ├── revoke_privileges.sql
+│   └── access_control.sql
+│
+├── 07_PERFORMANCE_OPTIMIZATION/
+│   ├── index_management.sql
+│   ├── query_optimization.sql
+│   ├── execution_plans.sql
+│   └── performance_testing.md
+│
+├── 08_BACKUP_AND_RECOVERY/
+│   ├── full_backup.md
+│   ├── database_restore.md
+│   ├── mysqldump_commands.md
+│   └── recovery_testing.md
+│
+├── 09_DATABASE_MONITORING/
+│   ├── database_health_checks.sql
+│   ├── process_monitoring.sql
+│   ├── connection_monitoring.sql
+│   └── monitoring_documentation.md
+│
+├── 10_DATABASE_ADMINISTRATION/
+│   ├── database_users.sql
+│   ├── database_maintenance.sql
+│   ├── tablespace_and_storage.md
+│   └── server_configuration.md
+│
+├── 11_HIGH_AVAILABILITY_AND_DISASTER_RECOVERY/
+│   ├── replication_setup.md
+│   ├── disaster_recovery_plan.md
+│   └── recovery_procedures.md
+│
+├── 12_AUTOMATION/
+│   ├── automated_backup.sh
+│   ├── backup_scheduler.md
+│   └── maintenance_automation.md
+│
+├── 13_TESTING_AND_DOCUMENTATION/
+│   ├── test_cases.md
+│   ├── test_results/
+│   ├── screenshots/
+│   └── technical_documentation.md
+│
+└── 14_PROJECT_REPORT/
+    ├── project_overview.md
+    ├── challenges_and_solutions.md
+    └── lessons_learned.md
