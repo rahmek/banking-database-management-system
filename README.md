@@ -13,6 +13,7 @@ The Banking Database Management System (bank_db) is designed using a relational 
 | [View Database Architecture](ce396aee-8646-4e8b-a749-ad3654429569.png) |
 | [View Entity Relationship Diagram](2f4fd72e-058a-4296-9f6c-4189f6402d44%20ERD.png) |
 
+
 | TABLE NAME | VIEW SQL SCRIPT |
 |---|---|
 | CUSTOMERS | [View Customers Script](customers%20scripts%20code.sql) |
