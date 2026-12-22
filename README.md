@@ -15,6 +15,8 @@ The Banking Database Management System (bank_db) is designed using a relational 
 
 ## 2. DATABASE CREATION 
 
+This section demonstrates the creation and management of the banking database, including the development of tables, columns, data types, primary keys, foreign keys, constraints, and relationships.
+
 | TABLE NAME | VIEW SQL SCRIPT |
 |---|---|
 | CUSTOMERS | [View Customers Script](customers%20scripts%20code.sql) |
@@ -28,6 +30,8 @@ The Banking Database Management System (bank_db) is designed using a relational 
 
 ### 2. SQL QUERIES
 
+This section demonstrates fundamental SQL operations used to retrieve, filter, sort, and analyze banking records. It includes SELECT statements, WHERE conditions, ORDER BY, DISTINCT, and aggregate functions.
+
 | CATEGORY | VIEW SCRIPT |
 |---|---|
 | BASIC SQL QUERIES | [View Basic Queries](Basic%20Sql%20queries.%20sql.sql) |
@@ -35,7 +39,9 @@ The Banking Database Management System (bank_db) is designed using a relational 
 | SUBQUERIES | [View Subqueries](SubQueries.sql) |
 | DATA MANIPULATION (DML) | [View Data Manipulation](DATA%20MANIPULATION.sql) |
 
-### 3. ⚙️ PL/SQL DEVELOPMENT
+### 3.  PL/SQL DEVELOPMENT
+
+This section demonstrates database programming techniques used to automate operations and manage business logic within the database. It includes stored procedures, functions, views, and triggers.
 
 | CATEGORY | VIEW SQL SCRIPT |
 |---|---|
@@ -45,6 +51,8 @@ The Banking Database Management System (bank_db) is designed using a relational 
 | TRIGGERS | [View Triggers Script](trigger%20scripts.sql) |
 
 ### 4. DATABASE SECURITY AND ACCESS CONTROL
+
+This section demonstrates database security practices designed to protect sensitive banking information. It covers user management, role-based access control, privilege assignment, and GRANT and REVOKE operations.
 
 | CATEGORY | VIEW SQL SCRIPT |
 |---|---|
