@@ -26,7 +26,7 @@ The Banking Database Management System (bank_db) is designed using a relational 
 | TRANSACTIONS | [View Transactions Script](scripts%20for%20branch_data.sql) |
 | LOANS | [View Loans Script](loans_scripts%20code.sql) |
 
-### 2. 📚 SQL QUERIES
+### 2. SQL QUERIES
 
 | CATEGORY | VIEW SCRIPT |
 |---|---|
@@ -44,7 +44,7 @@ The Banking Database Management System (bank_db) is designed using a relational 
 | VIEWS | [View Views Script](views%20script.sql) |
 | TRIGGERS | [View Triggers Script](trigger%20scripts.sql) |
 
-### 4. 🔐 DATABASE SECURITY AND ACCESS CONTROL
+### 4. DATABASE SECURITY AND ACCESS CONTROL
 
 | CATEGORY | VIEW SQL SCRIPT |
 |---|---|
