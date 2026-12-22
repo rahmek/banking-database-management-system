@@ -53,13 +53,23 @@ The Banking Database Management System (bank_db) is designed using a relational 
 | ACCESS CONTROL | [View Access Control](https://github.com/rahmek/banking-database-management-system/commit/92be543db17921fa07ddebbc9a0c175829fc33fc) |
 | DATA MANIPULATION | [View Data Manipulation](DATA%20MANIPULATION.sql) |
 
-### 5. Performance Optimization
-- [Index Management](Performance-Optimization/indexes.sql)
-- [Query Optimization](Performance-Optimization/query-optimization.sql)
 
-### 6. Backup and Recovery
-- [Backup Scripts](Backup-and-Recovery/backup.sql)
-- [Recovery Documentation](Backup-and-Recovery/recovery.md)
+##  PERFORMANCE OPTIMIZATION
+
+This section demonstrates database performance management techniques designed to improve query execution, database efficiency, and data retrieval.
+
+| CATEGORY | SQL SCRIPT |
+|---|---|
+| PERFORMANCE OPTIMIZATION | [View Performance Optimization Script](PERFORMANCE%20OPTIMIZATION.sql) |
+
+
+##  BACKUP AND RECOVERY
+
+This section demonstrates database backup and recovery practices designed to protect banking data and support database restoration in the event of data loss or system failure.
+
+| CATEGORY | SQL SCRIPT |
+|---|---|
+| BACKUP AND RECOVERY | [View Backup and Recovery Script](back%20up%20and%20recovery.sql) |
 
 ### 7. Project Documentation
 - [Database Overview](Database-Design/README.md)
