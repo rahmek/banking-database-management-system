@@ -84,11 +84,6 @@ This section demonstrates database backup and recovery practices designed to pro
 - [Entity Relationship Diagram](Database-Design/ERD.md)
 - [Project Screenshots](Screenshots/README.md)
 
----
-
-**Technologies:** Oracle SQL | PL/SQL | MySQL | SQL Server | GitHub
-
-**Professional Focus:** Database Administration | Database Security | Data Management | Performance Optimization
 
 
 BANKING-DATABASE-MANAGEMENT-SYSTEM/
